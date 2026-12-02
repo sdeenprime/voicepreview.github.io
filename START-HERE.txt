@@ -1,0 +1,26 @@
+PUBLISH YOUR AUDIOBOOK PLAYER ON GITHUB PAGES
+============================================
+
+1. Extract this ZIP on your computer.
+2. Sign in to https://github.com and create a new PUBLIC repository.
+   Suggested name: audiobook-previews
+   You do not need to add a README, .gitignore, or license.
+3. Open the repository and choose "uploading an existing file".
+4. Upload everything from the extracted folder, preserving the audio,
+   covers, and download folders. You can drag the folder contents into
+   GitHub's upload page in Chrome or Edge.
+5. Commit the upload.
+6. In the repository, open Settings > Pages.
+7. Under Build and deployment, select "Deploy from a branch".
+8. Select branch "main" and folder "/(root)", then Save.
+9. Wait a few minutes and refresh Settings > Pages.
+
+Your address will normally be:
+https://YOUR-GITHUB-USERNAME.github.io/audiobook-previews/
+
+Keep the folder structure exactly as provided. Do not upload only
+index.html: the audio, covers, and download folders are required.
+
+Do not share your GitHub password or personal access token in chat.
+If you revoke an exposed token: GitHub > Settings > Developer settings
+> Personal access tokens.
